@@ -4,4 +4,4 @@ The tasks that make up your project will usually be what Github calls "issues." 
 
 You can also use Github to discuss various tasks with the OCP general editors. If you click on an issue (i.e., a task) you can open it up and make comments. The general editors will see those comments and can interact with you about the task. This keeps our conversations in one place rather than being scattered through a series of emails.
 
-Before you start using this project management system you will need you to email your Github username to Ian Scott so that you can be added as a project contributor. If you do not already have a Github account you can create one at no charge here: https://github.com. 
+Before you start using this project management system you will need you to email your Github username to Ian Scott so that you can be added as a project contributor. If you do not already have a Github account you can create one at no charge here: https://github.com/join. 
